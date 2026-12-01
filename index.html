@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linear Control Systems • Unit 1.0 Notes — Kanak</title>
+  <meta name="description" content="Unit 1.0: Basics of Control Systems — Complete Study Notes, Block Diagrams, Examples, Effects of Feedback, and Solved Numericals." />
+  <meta property="og:title" content="Linear Control Systems • Unit 1.0 Study Notes" />
+  <meta property="og:description" content="Complete Unit 1.0 Study Guide in English & Hinglish with Block Diagrams and Stepwise Numericals." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-lang="en" class="book-pages">
+
+  <!-- ==================== COMPACT MOBILE-FIRST STICKY TOPBAR ==================== -->
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">LCS</div>
+        <div>
+          <h1 class="brand-title">
+            <span class="lang-en">Linear Control Systems • Unit 1.0</span>
+            <span class="lang-hi">Linear Control Systems • Unit 1.0</span>
+          </h1>
+          <div class="brand-sub">
+            <span class="lang-en">Basics of Control Systems • Study Notes for Kanak</span>
+            <span class="lang-hi">Basics of Control Systems • Kanak Ke Liye Notes</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang-btn="en" type="button">English</button>
+          <button class="lang-btn" data-lang-btn="hi" type="button">Hinglish</button>
+        </div>
+
+        <div class="progress-pill" id="progressPill">0 / 32</div>
+
+        <button class="btn btn-outline-light" id="previewBtn" type="button">
+          <span class="lang-en">Preview</span>
+          <span class="lang-hi">Preview</span>
+        </button>
+        <button class="btn btn-gold" id="printBtn" type="button">
+          <span>🖨️</span>
+          <span class="lang-en">Print A4 Notes</span>
+          <span class="lang-hi">Print A4 Notes</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Quick-Jump Bar (Visible on Phones/Tablets) -->
+    <div class="mobile-strip no-print">
+      <select class="mobile-select" id="mobileJump" aria-label="Jump to module topic">
+        <option value="">Jump to Topic (1–32)...</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- PRINT-ONLY REPEATING MAROON PAGE FRAME -->
+  <div class="print-page-frame" aria-hidden="true"></div>
+
+  <!-- ==================== MAIN LAYOUT ==================== -->
+  <div class="layout">
+
+    <!-- DESKTOP SIDEBAR INDEX -->
+    <aside class="sidebar no-print">
+      <h2 class="sidebar-heading">
+        <span class="lang-en">Unit 1 Index (32 Topics)</span>
+        <span class="lang-hi">Unit 1 Index (32 Topics)</span>
+      </h2>
+      <ul class="toc-list" id="tocList"></ul>
+    </aside>
+
+    <!-- MAIN STUDY NOTES CONTAINER -->
+    <main class="notes-container">
+
+      <!-- ATTRACTIVE COVER FIRST PAGE (Screen + Dedicated A4 Page 1) -->
+      <section class="cover-page">
+        <div class="cover-ribbon">
+          <span class="lang-en">★ PREPARED FOR KANAK ★</span>
+          <span class="lang-hi">★ KANAK KE LIYE SPECIAL NOTES ★</span>
+        </div>
+
+        <div class="cover-crest">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="60" cy="60" r="54" fill="rgba(255,255,255,0.08)" stroke="#f6d580" stroke-width="2.5" stroke-dasharray="6 4"/>
+            <circle cx="60" cy="60" r="42" fill="#350713" stroke="#f6d580" stroke-width="2"/>
+            <path d="M30 60 H48 M72 60 H90" stroke="#ffeab8" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="60" cy="60" r="11" fill="#6b152b" stroke="#f6d580" stroke-width="2.5"/>
+            <text x="60" y="64" text-anchor="middle" font-size="11" font-weight="800" fill="#ffeab8">G</text>
+            <path d="M84 60 C84 86 36 86 36 67" fill="none" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round"/>
+            <polygon points="36,63 32,71 40,71" fill="#5eead4"/>
+            <text x="60" y="34" text-anchor="middle" font-size="9.5" font-weight="800" fill="#f6d580">UNIT 1.0</text>
+          </svg>
+        </div>
+
+        <div class="cover-kicker">
+          <span class="lang-en">Linear Control Systems • Study Notes</span>
+          <span class="lang-hi">Linear Control Systems • Complete Notes</span>
+        </div>
+
+        <h1 class="cover-title">
+          <span class="lang-en">Unit 1.0: Basics of Control Systems</span>
+          <span class="lang-hi">Unit 1.0: Basics of Control Systems</span>
+        </h1>
+
+        <p class="cover-subtitle">
+          <span class="lang-en">Complete topic-wise notes with clear definitions, block diagrams, real-life examples, and step-by-step solved numericals.</span>
+          <span class="lang-hi">Bilkul basic se poora Unit 1 — aasaan definitions, block diagrams, real-life examples aur step-by-step numericals ke saath.</span>
+        </p>
+
+        <div class="cover-pillars">
+          <div class="pillar-item">
+            <span class="pillar-num">01</span>
+            <div>
+              <strong><span class="lang-en">Concepts of Control Systems</span><span class="lang-hi">Concepts of Control Systems</span></strong>
+              <small><span class="lang-en">Building blocks, signals &amp; LTI classification</span><span class="lang-hi">6 parts, signals aur LTI types</span></small>
+            </div>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">02</span>
+            <div>
+              <strong><span class="lang-en">Open vs Closed Loop</span><span class="lang-hi">Open vs Closed Loop</span></strong>
+              <small><span class="lang-en">Block diagrams, derivation &amp; 12 differences</span><span class="lang-hi">Diagrams, derivation aur 12 antar</span></small>
+            </div>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">03</span>
+            <div>
+              <strong><span class="lang-en">Real-World Examples</span><span class="lang-hi">Real-World Examples</span></strong>
+              <small><span class="lang-en">Toaster, AC, Iron, Tank, Motor &amp; Human Body</span><span class="lang-hi">Toaster, AC, Iron, Tank, Motor</span></small>
+            </div>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">04</span>
+            <div>
+              <strong><span class="lang-en">Effects of Feedback &amp; Numericals</span><span class="lang-hi">Effects of Feedback &amp; Numericals</span></strong>
+              <small><span class="lang-en">Gain, sensitivity, disturbance, MCQs &amp; Viva</span><span class="lang-hi">Gain, sensitivity, disturbance &amp; Viva</span></small>
+            </div>
+          </div>
+        </div>
+
+        <div class="cover-meta-bar">
+          <span><strong>Prepared For:</strong> Kanak</span>
+          <span><strong>Subject:</strong> Linear Control Systems</span>
+          <span><strong>Unit:</strong> 1.0 (Basics)</span>
+          <span><strong>Date:</strong> ___/___/20___</span>
+        </div>
+      </section>
+
+      <!-- DYNAMIC 32 MODULES INJECTED HERE -->
+      <div id="modulesRoot" class="notes-container"></div>
+
+    </main>
+  </div>
+
+  <script src="diagrams.js"></script>
+  <script src="data-part1.js"></script>
+  <script src="data-part2.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
